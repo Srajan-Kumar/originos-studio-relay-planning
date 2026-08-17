@@ -1,0 +1,13 @@
+schema_version: "1.0"
+project_slug: sample-project
+version: 1.0.0
+status: approved
+namespaces:
+  capability:
+    values:
+      concept-journey:
+        status: active
+  audience:
+    values:
+      creative-team:
+        status: active

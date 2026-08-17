@@ -1,0 +1,105 @@
+index_schema_version: "1.0"
+index_kind: project-brain-metadata-locator
+project_slug: sample-project
+generator:
+  name: originos-project-brain-indexer
+  version: 1.0.0
+validator:
+  name: originos-project-brain-validator
+  version: 1.0.0
+universal_vocabulary:
+  id: originos-universal-tags
+  version: 1.0.0
+  digest: sha256:46c8ed1d6d6713f56a8431ca18eceea65a94456dc5f60972efd86295a269b1eb
+project_vocabulary:
+  version: 1.0.0
+  digest: sha256:fb416d60f24f0dbae885137ff683ba22be23943c6f01db206e9bba76757bbd6a
+content_manifest_digest: sha256:4ceb3a67f0a8bc1745b96009028ef9a7fbaf60d392532e4e6cb42c1819ca4323
+documents:
+  - document_id: STUDIO-RELAY-PRINCIPLES
+    path: brain/principles.md
+    title: Studio Relay working principles
+    status: approved
+    version: "0.1"
+    owner: Studio Relay Founder
+    classification: project-principle
+    applies_to:
+      - sample-project
+    dependencies: []
+    tags: &a1
+      universal:
+        - u:concern/usability
+        - u:domain/foundation
+      project:
+        - p:sample-project/audience/creative-team
+    access:
+      classification: public
+      default_scope: public-approved
+    governing_principle_document_ids: []
+    supersedes: []
+    superseded_by: []
+    document_digest: sha256:cc5381b102053ead58c1daee3ac78c97fa21566006530701e2ad036d9c424c5e
+  - document_id: STUDIO-RELAY-PRODUCT
+    path: brain/product.md
+    title: Studio Relay product direction
+    status: approved
+    version: "0.1"
+    owner: Studio Relay Founder
+    classification: product-specification
+    applies_to:
+      - sample-project
+    dependencies: []
+    tags: &a2
+      universal:
+        - u:concern/usability
+        - u:domain/foundation
+      project:
+        - p:sample-project/audience/creative-team
+        - p:sample-project/capability/concept-journey
+    access:
+      classification: public
+      default_scope: public-approved
+    governing_principle_document_ids:
+      - STUDIO-RELAY-PRINCIPLES
+    supersedes: []
+    superseded_by: []
+    document_digest: sha256:cd70fcca37d1200f5875778b621c818ad361018b264d94aca3fc2d9911d09638
+sections:
+  - section_id: STUDIO-RELAY-PRINCIPLES:S01
+    document_id: STUDIO-RELAY-PRINCIPLES
+    path: brain/principles.md
+    heading: Working principles
+    heading_level: 2
+    anchor: working-principles
+    locator:
+      byte_start: 0
+      byte_end: 291
+      start_line: 1
+      end_line: 3
+    section_digest: sha256:cc5381b102053ead58c1daee3ac78c97fa21566006530701e2ad036d9c424c5e
+    status: approved
+    tags: *a1
+    access:
+      classification: public
+      default_scope: public-approved
+    governing_principle_section_ids: []
+  - section_id: STUDIO-RELAY-PRODUCT:S01
+    document_id: STUDIO-RELAY-PRODUCT
+    path: brain/product.md
+    heading: Product direction
+    heading_level: 2
+    anchor: product-direction
+    locator:
+      byte_start: 0
+      byte_end: 322
+      start_line: 1
+      end_line: 3
+    section_digest: sha256:cd70fcca37d1200f5875778b621c818ad361018b264d94aca3fc2d9911d09638
+    status: approved
+    tags: *a2
+    access:
+      classification: public
+      default_scope: public-approved
+    governing_principle_section_ids:
+      - STUDIO-RELAY-PRINCIPLES:S01
+retired_section_ids: []

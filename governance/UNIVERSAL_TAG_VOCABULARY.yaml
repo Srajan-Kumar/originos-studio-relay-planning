@@ -1,0 +1,13 @@
+schema_version: "1.0"
+vocabulary_id: originos-universal-tags
+version: 1.0.0
+status: approved
+namespaces:
+  concern:
+    values:
+      usability:
+        status: active
+  domain:
+    values:
+      foundation:
+        status: active
